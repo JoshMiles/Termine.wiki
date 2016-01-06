@@ -24,6 +24,6 @@ Now try running your game.
 
 Notice how the window is titled with your GameName. That's just one of the many purposes of that variable.
 
-**Next Tutorial: Your First Termine Game - Sprites, Players, Maps**
+[**Next Tutorial: Your First Termine Game - Sprites, Players, Maps**](https://github.com/JoshMiles/Termine/wiki/Your-First-Termine-Game---Sprites,-Players,-Maps)
 
 
