@@ -17,5 +17,5 @@ You've successfully installed the most up-to-date version of Termine.
 
 You'll notice that it will automatically create a file named Game.cs and will replace Program.cs with an updated version.
 
-***** Now we can begin with Your First Termine Game! *****
+**Now we can begin with Your First Termine Game!**
 
